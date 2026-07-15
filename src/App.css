@@ -1,0 +1,17 @@
+function App() {
+  return (
+    <main>
+      <h1>Thiago Camargo</h1>
+      <h2>Software Engineer</h2>
+      <p>
+        Desenvolvendo soluções inteligentes com software, automação e
+        inteligência artificial.
+      </p>
+
+      <button>Ver projetos</button>
+      <button>Entrar em contato</button>
+    </main>
+  );
+}
+
+export default App;
